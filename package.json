@@ -1,0 +1,17 @@
+{
+  "name": "drive-ready-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A free, local-first beginner manual for learner drivers and their practice partners.",
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test",
+    "start": "python3 -m http.server 8080 --directory site"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

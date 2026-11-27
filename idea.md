@@ -1,0 +1,6 @@
+Problem: A 16-year-old in Indiana has 37 of 50 supervised driving hours recorded on a crumpled school handout, but the family cannot tell whether the required night hours were covered, the permit test is in 10 days, and nobody knows which sections of the state manual to review first.
+Who: Teen learner drivers (roughly 15–18), adult learner drivers, and the parent, guardian, or trusted friend who supervises their behind-the-wheel practice.
+Today: They juggle a state BMV/DMV handbook, a driving-school packet, a notes app, and forum tips; practice follows whatever route is convenient, hours get reconstructed from memory, and test-day preparation becomes a rushed reread of a dense manual.
+Alternatives: State DMV/BMV driver manuals are authoritative but dense and include no practice plan or supervision log; DMV practice-test apps such as DMV Genie and Driving Tests drill questions but do not connect wrong answers to the official manual, organize behind-the-wheel sessions, or help a practice partner coach calmly.
+Why this wins: It turns the official manual into a four-week active-recall plan, adds a printable hour/night/skill log and a calm test-day checklist, supplies cited mock questions and an insurance primer, and teaches a verify-with-the-DMV workflow instead of pretending AI is the authority.
+VERDICT: BUILD
